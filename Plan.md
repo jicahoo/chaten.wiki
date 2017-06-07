@@ -1,7 +1,11 @@
 1. Search and investigation. (2hours)
 2. Flume Hello World (8hours)
+https://github.com/big-data-europe/docker-flume
 3. Hive Hello World (8hours)
+https://github.com/big-data-europe/docker-hive
 4. ElaticSearch Hello World(8hours)
+https://github.com/elastic/elasticsearch-docker
+
 2. Setup environment to run the first end-to-end. (40hours)
 3. Use real data and produce usefule value (40hours)
 
