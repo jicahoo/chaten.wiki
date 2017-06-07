@@ -1,0 +1,3 @@
+
+
+Flume ---(JDBC)----> Hive
