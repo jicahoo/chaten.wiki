@@ -1,3 +1,3 @@
 
 
-Flume ---(JDBC)----> Hive
+Flume ---(JDBC)----> Hive --- (?) ---> ElasticSearch
