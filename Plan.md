@@ -10,3 +10,4 @@ https://github.com/elastic/elasticsearch-docker
 3. Use real data and produce usefule value (40hours)
 
 这仅仅是第一步，无论工作如何变动，都要继续。
+4. 重要的是产品化, 容灾，可扩展，结果可靠。
