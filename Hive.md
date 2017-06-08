@@ -7,3 +7,7 @@
 ## Hive 代码
 * https://cwiki.apache.org/confluence/display/Hive/HowToContribute
 * https://git-wip-us.apache.org/repos/asf/hive.git
+
+
+## Hadoop Hello World
+* https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-common/SingleCluster.html
