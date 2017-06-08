@@ -1,1 +1,2 @@
-## Why place Hive between Flume and ElasticSearch
+-----
+## 1. Why place Hive between Flume and ElasticSearch?
