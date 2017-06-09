@@ -13,3 +13,4 @@
 
 ## Hadoop Hello World
 * https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-common/SingleCluster.html
+* https://www.tutorialspoint.com/hadoop/hadoop_enviornment_setup.htm
