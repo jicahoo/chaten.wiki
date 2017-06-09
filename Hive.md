@@ -24,3 +24,8 @@
   $ $HADOOP_HOME/bin/hadoop fs -chmod g+w   /tmp
   $ $HADOOP_HOME/bin/hadoop fs -chmod g+w   /user/hive/warehouse
 ```
+
+## Tried below commands successfully.
+```sql
+CREATE TABLE pokes (foo INT, bar STRING);
+```
