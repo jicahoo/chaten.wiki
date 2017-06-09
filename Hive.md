@@ -29,6 +29,7 @@
 ```sql
 CREATE TABLE pokes (foo INT, bar STRING);
 insert into table pokes values (1, "hello");
+select p.foo from pokes p;
 SHOW TABLES;
 DESCRIBE invites;
 ```
