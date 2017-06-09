@@ -28,6 +28,7 @@
 ## Tried below commands successfully.
 ```sql
 CREATE TABLE pokes (foo INT, bar STRING);
+insert into table pokes values (1, "hello");
 SHOW TABLES;
 DESCRIBE invites;
 ```
