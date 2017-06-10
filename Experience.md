@@ -1,1 +1,1 @@
-# Set up a Hadoop environment. Deem it as a service, other components can call it very easily. 
+* Set up a Hadoop environment. Deem it as a service, other components can call it very easily. 
