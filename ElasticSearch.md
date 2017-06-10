@@ -9,5 +9,6 @@ ElasticSearch:
 
 ## ElasticSearch integration with Hadoop
 * https://www.elastic.co/products/hadoop
+* http://brownsofa.org/blog/2015/03/08/querying-elasticsearch-from-hive/
 ## Reference
 * Samples: http://www.elasticsearchtutorial.com/elasticsearch-in-5-minutes.html
