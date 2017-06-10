@@ -1,6 +1,6 @@
 # A requirements sample:
-
-1.现有客户电话信息表bcfmcidi，客户扩展信息表 cust_ecif 两张表，表结构如下：
+下面这个需求，已经做出简单的POC, 参见code中的poc文件夹。
+现有客户电话信息表bcfmcidi，客户扩展信息表 cust_ecif 两张表，表结构如下：
 
 ```sql
 bcfmcidi：
