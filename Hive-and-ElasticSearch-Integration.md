@@ -3,10 +3,10 @@
 * http://brownsofa.org/blog/2015/03/08/querying-elasticsearch-from-hive/ (Create data in es and query from hive)
 
     * Add jar elasticsearch-hadoop-5.4.1/dist/elasticsearch-hadoop-5.4.1.jar
-```
-bin/hive
-ADD JAR <JarLocalFsPath>
-```
+    ```
+    bin/hive
+    ADD JAR <JarLocalFsPath>
+    ```
 
     * ElasticSearch requests (successful with some my fix)
 
