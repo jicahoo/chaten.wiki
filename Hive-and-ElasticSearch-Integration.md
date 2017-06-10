@@ -1,12 +1,15 @@
 * https://www.elastic.co/guide/en/elasticsearch/hadoop/current/hive.html (type conversion)
 
 * http://brownsofa.org/blog/2015/03/08/querying-elasticsearch-from-hive/ (Create data in es and query from hive)
+
     * Add jar elasticsearch-hadoop-5.4.1/dist/elasticsearch-hadoop-5.4.1.jar
 ```
 bin/hive
 ADD JAR <JarLocalFsPath>
 ```
+
     * ElasticSearch requests (successful with some my fix)
+
 ```shell
 curl -v -XPUT http://localhost:9200/idx_foo
 curl -v -XPUT 'http://localhost:9200/idx_foo/_mapping/analysis' -d '{
@@ -54,7 +57,9 @@ curl -v -XPOST http://localhost:9200/_bulk -d '
 { "analyserVersion": "0.0.1", "analysisTime": "2015-03-07T16:12:08Z", "documentIdentifier": "doc9", "topics": ["programming", "clojure", "databases"] }
 '
 ```
+
     *Hive SQL (succesful)
+
 ```sql
 CREATE DATABASE es_test;
 USE es_test;
