@@ -1,7 +1,10 @@
 ElasticSearch:
+## Start and check
+* bin/elasticsearch
+* curl http://localhost:9200
 
-## Useful REST API
-*  curl http://localhost:9200
+## Send Request
+* TODO
 
 ## Hello World
 * Just download and run: https://www.elastic.co/downloads/elasticsearch
