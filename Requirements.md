@@ -1,5 +1,5 @@
 # A requirements sample:
-下面这个需求，已经做出简单的POC, 参见code中的poc文件夹。
+下面这个需求，已经做出简单的POC, 参见[代码](https://github.com/jicahoo/chaten/blob/master/poc/hive_custom_info_join_and_conversion.sql)。
 现有客户电话信息表bcfmcidi，客户扩展信息表 cust_ecif 两张表，表结构如下：
 
 ```sql
