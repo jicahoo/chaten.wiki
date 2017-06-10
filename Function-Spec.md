@@ -5,7 +5,7 @@
 ```
 http://<es_ip>/customer/customerinfo/_search?q=name:<customer_name>
 ```
-*Response:
+* Response:
 ```
 ES response contains phone number, location, gender
 ```
