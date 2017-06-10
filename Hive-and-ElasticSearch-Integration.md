@@ -2,6 +2,7 @@
 
 * Insert data into ElasticSearch via Hive.
 * Query data from ElasticSearch via Hive. [OK]
+* Offload the data(index) of ElasticSearch and archive it to Hive.
 
 
 ## Tried
