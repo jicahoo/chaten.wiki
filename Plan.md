@@ -6,7 +6,7 @@ https://github.com/big-data-europe/docker-hive
 4. ElaticSearch Hello World(8hours)(DOne. 30mins)
 https://github.com/elastic/elasticsearch-docker
 
-2. Setup environment to run the first end-to-end. (40hours) 全力以赴，尽快把一个end-to-end测试跑通。不然，又要烂尾。
+2. Setup environment to run the first end-to-end. (40hours) 
 * Hive+ElasticSerach's end to end is OK. Check Hive and ElasticSearch Integration Secion and poc folder in code.
 * TODO: FLUME.
 3. Setup hadoop/hive cluster and ElasticSearch Cluster. (24hours)
@@ -15,6 +15,4 @@ https://github.com/elastic/elasticsearch-docker
 4. Use real data and produce useful value (40hours)
 * TODO: Use the system to do real things.
 
-
-这仅仅是第一步，无论工作如何变动，都要继续。
 4. 重要的是产品化：客户用户的数据安全，容灾，可扩展，性能，成本，结果可靠。
