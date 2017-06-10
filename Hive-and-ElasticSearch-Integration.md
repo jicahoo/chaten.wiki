@@ -58,32 +58,32 @@
 	'
 	```
 
-    *Hive SQL (succesful)
+    * Hive SQL (succesful)
 
-```sql
-CREATE DATABASE es_test;
-USE es_test;
+	```sql
+	CREATE DATABASE es_test;
+	USE es_test;
 
-CREATE EXTERNAL TABLE foo_analysis_doc_ids (
-analyser_version STRING,
-analysis_time TIMESTAMP,
-doc_id STRING,
-topics ARRAY<STRING>
-)
-STORED BY 'org.elasticsearch.hadoop.hive.EsStorageHandler'
-TBLPROPERTIES('es.resource'='idx_foo/analysis',
-'es.mapping.names'='doc_id:documentIdentifier,analysis_time:analysisTime,analyser_version:analyserVersion');
+	CREATE EXTERNAL TABLE foo_analysis_doc_ids (
+	analyser_version STRING,
+	analysis_time TIMESTAMP,
+	doc_id STRING,
+	topics ARRAY<STRING>
+	)
+	STORED BY 'org.elasticsearch.hadoop.hive.EsStorageHandler'
+	TBLPROPERTIES('es.resource'='idx_foo/analysis',
+	'es.mapping.names'='doc_id:documentIdentifier,analysis_time:analysisTime,analyser_version:analyserVersion');
 
-SELECT * FROM foo_analysis_doc_ids;
+	SELECT * FROM foo_analysis_doc_ids;
 
-SELECT DISTINCT(topic_list.t) AS topic
-FROM (SELECT explode(f.topics) AS t FROM foo_analysis_doc_ids AS f) AS topic_list
-ORDER BY topic;
+	SELECT DISTINCT(topic_list.t) AS topic
+	FROM (SELECT explode(f.topics) AS t FROM foo_analysis_doc_ids AS f) AS topic_list
+	ORDER BY topic;
 
-WITH topic_explosion AS (SELECT explode(f.topics) AS t FROM foo_analysis_doc_ids AS f),
-topics AS (SELECT DISTINCT(t) AS topic FROM topic_explosion)
-SELECT topics.topic, f.doc_id
-FROM foo_analysis_doc_ids f, topics
-WHERE array_contains(f.topics, topics.topic)
-ORDER BY topic, doc_id;
-```
+	WITH topic_explosion AS (SELECT explode(f.topics) AS t FROM foo_analysis_doc_ids AS f),
+	topics AS (SELECT DISTINCT(t) AS topic FROM topic_explosion)
+	SELECT topics.topic, f.doc_id
+	FROM foo_analysis_doc_ids f, topics
+	WHERE array_contains(f.topics, topics.topic)
+	ORDER BY topic, doc_id;
+	```
