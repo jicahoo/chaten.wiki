@@ -1,1 +1,1 @@
-* https://www.elastic.co/guide/en/elasticsearch/hadoop/current/hive.html
+* https://www.elastic.co/guide/en/elasticsearch/hadoop/current/hive.html (type conversion)
