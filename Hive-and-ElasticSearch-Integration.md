@@ -3,6 +3,9 @@
 * Insert data into ElasticSearch via Hive.
 * Query data from ElasticSearch via Hive. [OK]
 * Offload the data(index) of ElasticSearch and archive it to Hive.
+* https://prasanthkothuri.wordpress.com/2016/03/31/integrating-hadoop-and-elasticsearch-part-1-loading-into-and-querying-elasticsearch-from-apache-hive/
+* Move Data of ES to Hive-HDFS: CREATE EXTERNAL TABLE for ES data, CREATE a INTERNAL TABLE with the same schema. Then INSERT INTO INTERNAL_TABLE SELECT * FROM EXTERNAL_TABLE;
+* Move Data of Hive to ES: CREATE EXTERNAL TABLE for ES. Then INSERT INTO ES_TABLE SELECT * FROM ORIGIN_TABLE_HIVE.
 
 
 ## Tried
