@@ -6,5 +6,12 @@
 ## Hadoop
 * Input -> Split -> Shuffle -> Map -> Partition -> Reduce -> Merge -> Output (http://www.tuicool.com/articles/uaQVjqm)
 * Have to know above processes at source code level.
+* You don't have to know all code details. And it is impossible for individual. 
+* You have to know overall code structure of Hadoop.
+* You have to know the code details of some sub module.
+* You can quickly find the code place when you want to change some functions of Hadoop. Change it and test it. 
+* You have to know about how to improve the performance of Hadoop. Or the ways used by Hadoop to improve performance.
+* You have to know the HA of Hadoop.
+
 ## Reference
 * https://www.slideshare.net/hortonworks/hortonworks-elastic-searchfinal
