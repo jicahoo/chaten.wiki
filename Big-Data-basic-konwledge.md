@@ -7,6 +7,7 @@
 * MapReduce: Input -> Split -> Shuffle -> Map -> Partition -> Reduce -> Merge -> Output (http://www.tuicool.com/articles/uaQVjqm)
 * Have to know above processes at source code level.
 * You don't have to know all code details. And it is impossible for individual. 
+* But you can read ALL offical documents in offical website. I believe, more times you read, more knowledge you learned.
 * You have to know overall code structure of Hadoop.
 * You have to know the code details of some sub module.
 * You can quickly find the code place when you want to change some functions of Hadoop. Change it and test it. 
