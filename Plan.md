@@ -12,7 +12,9 @@ https://github.com/elastic/elasticsearch-docker
 3. Setup hadoop/hive cluster and ElasticSearch Cluster. (24hours)
 * In this procedures, need learn more about the hadoop,hive,es architecture.
 * TODO: FLUME cluster.??
+
 4. Use real data and produce useful value (40hours)
+
 * TODO: Use the system to do real things.
 
 4. 重要的是产品化：客户用户的数据安全，容灾，可扩展，性能，成本，结果可靠。
