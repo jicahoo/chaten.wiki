@@ -20,4 +20,4 @@ https://github.com/elastic/elasticsearch-docker
 4. 重要的是产品化：客户用户的数据安全，容灾，可扩展，性能，成本，结果可靠。
 
 5. Read ALL　offical doc of Hadoop
-*　[TODO] http://hadoop.apache.org/docs/stable/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html
+* [TODO] http://hadoop.apache.org/docs/stable/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html
