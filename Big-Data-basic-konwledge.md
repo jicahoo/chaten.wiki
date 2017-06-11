@@ -4,7 +4,7 @@
 3. Data source and type: clickstream, social,sensor/machine,geographic,server logs, unstructed(txt, picuture, html, video,e-mail, message, weibo,audio).
 
 ## Hadoop
-* Input -> Split -> Shuffle -> Map -> Partition -> Reduce -> Merge -> Output (http://www.tuicool.com/articles/uaQVjqm)
+* MapReduce: Input -> Split -> Shuffle -> Map -> Partition -> Reduce -> Merge -> Output (http://www.tuicool.com/articles/uaQVjqm)
 * Have to know above processes at source code level.
 * You don't have to know all code details. And it is impossible for individual. 
 * You have to know overall code structure of Hadoop.
