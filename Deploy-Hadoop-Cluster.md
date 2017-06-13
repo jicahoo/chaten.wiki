@@ -18,7 +18,7 @@
 * 1 machine for ResourceManager
 * 1 machine for Web App Proxy Server
 * 1 machine for Map Reduce Job History Server
-* other machines for DataNode and NodeManager.
+* other machines for DataNode and NodeManager. Two roles for one machine.
 
 # Reference
 * http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/ClusterSetup.html
