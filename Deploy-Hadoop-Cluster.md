@@ -6,5 +6,13 @@
 * JAVA_HOME: /hadoop_env/jdk
 * HADOOP_HOME: /hadoop_env/hadoop
 
+# Topology
+* NameNode: 1
+* DataNode: 3
+* ResourceManager: 1
+* NodeManager?
+* WebAppProxy:?
+* MapReduceJobHistory Server ?
+
 # Reference
 * http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/ClusterSetup.html
