@@ -8,6 +8,7 @@
 * NAME NODE: /hadoop_env/namendoe/store
 * Allow DataNode file: /hadoop_env/namenode/conf/datanode-allow.list
 * DataNode store: /hadoop_env/datanode/store
+* ResourceManager: /hadoop_env/resourcemanager/include_nodemanagers.list
 
 # Topology
 * NameNode: 1
