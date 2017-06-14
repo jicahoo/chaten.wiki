@@ -5,6 +5,7 @@
 # Machine Template
 * JAVA_HOME: /hadoop_env/jdk
 * HADOOP_HOME: /hadoop_env/hadoop
+* NAME NODE: /hadoop_env/namendoe_store
 
 # Topology
 * NameNode: 1
