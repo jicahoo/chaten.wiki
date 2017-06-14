@@ -5,8 +5,10 @@
 # Machine Template
 * JAVA_HOME: /hadoop_env/jdk
 * HADOOP_HOME: /hadoop_env/hadoop
-* NAME NODE: /hadoop_env/namendoe_store
-* Allow DataNode file: /hadoop_env/conf/datanode-allow.list
+* NAME NODE: /hadoop_env/namendoe/store
+* Allow DataNode file: /hadoop_env/namenode/conf/datanode-allow.list
+* DataNode store: /hadoop_env/datanode/store
+
 # Topology
 * NameNode: 1
 * DataNode: 3
