@@ -1,6 +1,8 @@
 # Knowledge
 
 * HDFS daemons are NameNode, SecondaryNameNode, and DataNode. YARN daemons are ResourceManager, NodeManager, and WebAppProxy. If MapReduce is to be used, then the MapReduce Job History Server will also be running. For large installations, these are generally running on separate hosts.
+# Java Version:
+* https://wiki.apache.org/hadoop/HadoopJavaVersions
 
 # Machine Template
 * JAVA_HOME: /hadoop_env/jdk
