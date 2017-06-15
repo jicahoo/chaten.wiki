@@ -11,7 +11,8 @@
 * ResourceManager: /hadoop_env/resourcemanager/include_nodemanagers.list  (should be ip address line by line?)
 * NodeManager: /hadoop_env/nodemanager/local_dir_1
 * NodeManager: /hadoop_env/nodemanager/log_dir_1
-*
+* MR history server: /hadoop_env/mr-history/tmp
+* MR history server: /hadoop_env/mr-history/done	
 
 # Topology
 * NameNode: 1
