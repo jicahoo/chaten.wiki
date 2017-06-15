@@ -9,6 +9,9 @@
 * Allow DataNode file: /hadoop_env/namenode/conf/datanode-allow.list (should be ip address line by line?)
 * DataNode store: /hadoop_env/datanode/store
 * ResourceManager: /hadoop_env/resourcemanager/include_nodemanagers.list  (should be ip address line by line?)
+* NodeManager: /hadoop_env/nodemanager/local_dir_1
+* NodeManager: /hadoop_env/nodemanager/log_dir_1
+*
 
 # Topology
 * NameNode: 1
