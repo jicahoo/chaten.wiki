@@ -34,3 +34,4 @@
 
 # Reference
 * http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/ClusterSetup.html
+* Verify Hadoop Install: http://cs.smith.edu/dftwiki/index.php/Hadoop_Tutorial_1_--_Running_WordCount
